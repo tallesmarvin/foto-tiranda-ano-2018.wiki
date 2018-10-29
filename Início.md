@@ -1,0 +1,2 @@
+
+Talles Marvin é um artista amapaense que busca entender o seu entorno do próprio modo, construindo um conjunto de convicções filosóficas, sociais e políticas a respeito de como vê a vida. ![Página no Facebook](https://www.facebook.com/TallesMarvinOficial/) 
